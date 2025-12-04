@@ -1,0 +1,82 @@
+<html lang="en">
+    <head>
+        <title>CSS float</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width , initial-scale=1"> 
+    <style>
+        *{
+            box-sizing:border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        header{
+            text-align: center;
+            padding:30px;
+            background-color: bisque;
+            color:brown;
+            font-size: 35px;
+        }
+        nav{
+            float: left;
+            width: 30%;
+            height:300px;
+            background-color:palevioletred;
+            padding:20px;
+        }
+        nav ul{
+            list-style-type: none;
+            padding:0px;
+        }
+        article{
+            float: left;
+            background-color: grey;
+            height:300px;
+            width:70%;
+            padding:20px;
+        }
+        section::after{
+            content: "";
+            display: table;
+            clear:both;
+
+        }
+        footer{
+            background-color: lightblue;
+            text-align: center;
+            padding: 20px;
+            color: blueviolet;
+        }
+        @media (max-width: 600px) {
+             nav, article {
+             width: 100%;
+             height: auto;
+        }
+    }
+    </style>
+    </head>
+    <body>
+    <header>
+        <h3>flowers</h3>
+    </header>
+    <section>
+        <nav>
+            <ul>
+                <li><a href="#">Lotus</a></li>
+                <li><a href="#">rose</a></li>
+                <li><a href="#">lily</a></li>
+            </ul>
+        </nav>
+        <article>
+            <h3>Lotus</h3>
+            <p>lotus ia an national flowers<br>
+                it seems like beautiful<br>
+                 it is light pink in color</p>
+        </article>
+    </section>
+    <footer>
+        <h1>footer</h1>
+    </footer>
+    </body>
+    </html>
+    
